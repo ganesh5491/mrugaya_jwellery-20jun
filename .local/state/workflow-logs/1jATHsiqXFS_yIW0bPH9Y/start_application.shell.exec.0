@@ -1,0 +1,916 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0KDevelopment mode: [33mtrue[39m
+Test Key Available: [33mtrue[39m
+Live Key Available: [33mtrue[39m
+Using TEST credentials for Razorpay
+Razorpay initialized with test credentials
+Key ID: rzp_test_Rko...
+Key Secret: Present
+Stripe credentials not found in environment variables
+Auth0 Config: {
+  baseURL: [32m'https://ac146a28-101f-4273-9d13-5ba1dc9e0258-00-21r8bnxorbc47.sisko.replit.dev'[39m,
+  callbackURL: [32m'https://ac146a28-101f-4273-9d13-5ba1dc9e0258-00-21r8bnxorbc47.sisko.replit.dev/callback'[39m,
+  clientID: [32m'Not set'[39m,
+  issuerBaseURL: [90mundefined[39m
+}
+Using client-side Auth0 authentication
+✅ Admin and Delivery routes registered
+3:03:48 PM [express] 🚀 Serving on port 5000
+DATABASE_URL: ✅ Loaded
+Failed to initialize admin system: error: relation "roles" does not exist
+    at [90mfile:///home/runner/workspace/[39mnode_modules/[4m@neondatabase/serverless[24m/index.mjs:1345:74
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async NeonPreparedQuery.execute [90m(/home/runner/workspace/[39mnode_modules/[4msrc[24m/neon-serverless/session.ts:102:18[90m)[39m
+    at async getRoleByName [90m(/home/runner/workspace/[39mserver/admin-storage.ts:431:18[90m)[39m
+    at async Module.seedDefaultRoles [90m(/home/runner/workspace/[39mserver/admin-storage.ts:2000:22[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/admin-routes.ts:186:7[90m)[39m {
+  length: [33m105[39m,
+  severity: [32m'ERROR'[39m,
+  code: [32m'42P01'[39m,
+  detail: [90mundefined[39m,
+  hint: [90mundefined[39m,
+  position: [32m'100'[39m,
+  internalPosition: [90mundefined[39m,
+  internalQuery: [90mundefined[39m,
+  where: [90mundefined[39m,
+  schema: [90mundefined[39m,
+  table: [90mundefined[39m,
+  column: [90mundefined[39m,
+  dataType: [90mundefined[39m,
+  constraint: [90mundefined[39m,
+  file: [32m'parse_relation.c'[39m,
+  line: [32m'1452'[39m,
+  routine: [32m'parserOpenTable'[39m
+}
+
+[1m[33mwarn[39m[22m - The class `duration-[8000ms]` is ambiguous and matches multiple utilities.
+[1m[33mwarn[39m[22m - If this is content and not a class, replace it with `duration-&lsqb;8000ms&rsqb;` to silence this warning.
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide1.jpg[33m instead of [36m/public/banner/banner-slide1.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide1.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide2.jpg[33m instead of [36m/public/banner/banner-slide2.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide2.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide3.jpg[33m instead of [36m/public/banner/banner-slide3.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide3.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide4.jpg[33m instead of [36m/public/banner/banner-slide4.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide4.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide5.jpg[33m instead of [36m/public/banner/banner-slide5.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide5.jpg?url[33m.[39m
+3:03:54 PM [express] GET /api/admin/auth/me 401 in 3ms :: {"message":"Unauthorized - Admin login req…
+3:03:54 PM [express] GET /api/delivery/auth/me 401 in 1ms :: {"message":"Unauthorized - Delivery age…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:08:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/product-card.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide1.jpg[33m instead of [36m/public/banner/banner-slide1.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide1.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide2.jpg[33m instead of [36m/public/banner/banner-slide2.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide2.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide3.jpg[33m instead of [36m/public/banner/banner-slide3.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide3.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide4.jpg[33m instead of [36m/public/banner/banner-slide4.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide4.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide5.jpg[33m instead of [36m/public/banner/banner-slide5.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide5.jpg?url[33m.[39m
+3:08:50 PM [express] GET /api/admin/auth/me 401 in 1ms :: {"message":"Unauthorized - Admin login req…
+3:08:50 PM [express] GET /api/delivery/auth/me 401 in 0ms :: {"message":"Unauthorized - Delivery age…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:17:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx?v=EoeyNBlpD4vufwokUtBNq, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:17:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/navigation.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:18:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/hero.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:18:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FeaturedCollection.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:18:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/WhyChooseUs.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:19:06 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/AboutSection.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:19:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Testimonials.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:20:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/InstagramSection.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:20:25 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/ContactSection.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:20:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/footer.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:20:56 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/FloatingChat.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:21:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/product-card.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:21:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx?v=EoeyNBlpD4vufwokUtBNq, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:22:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:22:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:22:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:22:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:22:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x5)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x6)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x7)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x8)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x9)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x10)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:23:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x11)[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide1.jpg[33m instead of [36m/public/banner/banner-slide1.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide1.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide2.jpg[33m instead of [36m/public/banner/banner-slide2.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide2.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide3.jpg[33m instead of [36m/public/banner/banner-slide3.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide3.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide4.jpg[33m instead of [36m/public/banner/banner-slide4.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide4.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide5.jpg[33m instead of [36m/public/banner/banner-slide5.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide5.jpg?url[33m.[39m
+3:24:02 PM [express] GET /api/admin/auth/me 401 in 1ms :: {"message":"Unauthorized - Admin login req…
+3:24:02 PM [express] GET /api/delivery/auth/me 401 in 1ms :: {"message":"Unauthorized - Delivery age…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:30:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/contexts/LanguageContext.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+[2m3:30:55 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/contexts/LanguageContext.tsx[22m Could not Fast Refresh ("translations" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m3:30:55 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=EoeyNBlpD4vufwokUtBNq, /src/components/navigation.tsx, /src/pages/hero.tsx, /src/pages/FeaturedCollection.tsx, /src/pages/WhyChooseUs.tsx, /src/pages/AboutSection.tsx, /src/pages/Testimonials.tsx, /src/pages/InstagramSection.tsx, /src/pages/ContactSection.tsx, /src/components/footer.tsx, /src/components/FloatingChat.tsx, /src/components/product-card.tsx, /src/App.tsx?v=EoeyNBlpD4vufwokUtBNq, /src/pages/products.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:31:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/contexts/LanguageContext.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+[2m3:31:05 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/contexts/LanguageContext.tsx[22m Could not Fast Refresh ("translations" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m3:31:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=EoeyNBlpD4vufwokUtBNq, /src/components/navigation.tsx, /src/pages/hero.tsx, /src/pages/FeaturedCollection.tsx, /src/pages/WhyChooseUs.tsx, /src/pages/AboutSection.tsx, /src/pages/Testimonials.tsx, /src/pages/InstagramSection.tsx, /src/pages/ContactSection.tsx, /src/components/footer.tsx, /src/components/FloatingChat.tsx, /src/components/product-card.tsx, /src/App.tsx?v=EoeyNBlpD4vufwokUtBNq, /src/pages/products.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:31:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/contexts/LanguageContext.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+[2m3:31:17 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/contexts/LanguageContext.tsx[22m Could not Fast Refresh ("translations" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m3:31:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=EoeyNBlpD4vufwokUtBNq, /src/components/navigation.tsx, /src/pages/hero.tsx, /src/pages/FeaturedCollection.tsx, /src/pages/WhyChooseUs.tsx, /src/pages/AboutSection.tsx, /src/pages/Testimonials.tsx, /src/pages/InstagramSection.tsx, /src/pages/ContactSection.tsx, /src/components/footer.tsx, /src/components/FloatingChat.tsx, /src/components/product-card.tsx, /src/App.tsx?v=EoeyNBlpD4vufwokUtBNq, /src/pages/products.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/product-card.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/product-card.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:33:57 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/products.tsx, /src/index.css?v=EoeyNBlpD4vufwokUtBNq[22m [33m(x2)[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide1.jpg[33m instead of [36m/public/banner/banner-slide1.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide1.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide2.jpg[33m instead of [36m/public/banner/banner-slide2.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide2.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide3.jpg[33m instead of [36m/public/banner/banner-slide3.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide3.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide4.jpg[33m instead of [36m/public/banner/banner-slide4.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide4.jpg?url[33m.[39m
+[33mAssets in public directory cannot be imported from JavaScript.
+If you intend to import that asset, put the file in the src directory, and use [36m/src/banner/banner-slide5.jpg[33m instead of [36m/public/banner/banner-slide5.jpg[33m.
+If you intend to use the URL of that asset, use [36m/banner/banner-slide5.jpg?url[33m.[39m
+3:34:04 PM [express] GET /api/admin/auth/me 401 in 2ms :: {"message":"Unauthorized - Admin login req…
+3:34:04 PM [express] GET /api/delivery/auth/me 401 in 0ms :: {"message":"Unauthorized - Delivery age…

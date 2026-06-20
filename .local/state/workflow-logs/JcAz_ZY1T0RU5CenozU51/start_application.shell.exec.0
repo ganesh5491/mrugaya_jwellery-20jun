@@ -1,0 +1,6 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> concurrently "cross-env NODE_ENV=development tsx server/index.ts" "node api/server.js" --names "frontend,backend" --prefix-colors "cyan,magenta"
+
+[1G[0K⠙[1G[0Ksh: 1: concurrently: not found
+[1G[0K⠙[1G[0K

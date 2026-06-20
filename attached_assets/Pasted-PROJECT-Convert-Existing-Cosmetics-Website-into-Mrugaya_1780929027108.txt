@@ -1,0 +1,120 @@
+PROJECT: Convert Existing Cosmetics Website into "Mrugaya Jewellery"
+
+Website Name: Mrugaya Jewellery
+
+Business Type:
+Online Artificial Jewellery Store selling premium and affordable jewellery across India through Instagram and WhatsApp orders.
+
+Brand Theme:
+Luxury, Elegant, Premium, Modern, Feminine
+
+Color Palette:
+
+* Gold (#D4AF37)
+* Black (#0F0F0F)
+* White (#FFFFFF)
+* Champagne Gold (#F5E6C8)
+
+Typography:
+Elegant luxury fonts for headings and clean modern fonts for body text.
+
+Target Audience:
+
+* Women aged 18-45
+* Fashion lovers
+* Wedding and festive shoppers
+* Daily wear jewellery buyers
+
+Homepage Sections:
+
+1. Hero Section
+   Headline:
+   "तुमच्या प्रत्येक खास क्षणासाठी खास दागिने"
+
+Subheadline:
+"Premium Artificial Jewellery Collection | Elegant Designs | Pan India Delivery"
+
+CTA Buttons:
+
+* Shop Now
+* View Collection
+
+Hero Image:
+Luxury jewellery model or premium jewellery collection.
+
+2. About Mrugaya Jewellery
+
+Heading:
+"मृगया ज्वेलरी बद्दल"
+
+Content:
+मृगया ज्वेलरीमध्ये आम्ही तुमच्यासाठी आकर्षक, दर्जेदार आणि ट्रेंडिंग ज्वेलरी कलेक्शन घेऊन आलो आहोत. प्रत्येक डिझाईन तुमच्या सौंदर्याला अधिक खुलवण्यासाठी निवडले जाते. गुणवत्ता, विश्वास आणि ग्राहकांचे समाधान हेच आमचे ध्येय आहे.
+
+3. Featured Categories
+
+* Necklaces
+* Mangalsutra
+* Earrings
+* Nath
+* Bangles
+* Bridal Collection
+* Daily Wear Collection
+* Combo Sets
+
+4. Why Choose Us
+
+✓ Premium Quality Products
+✓ Affordable Prices
+✓ Secure Payment
+✓ Fast Delivery
+✓ Trusted Customer Support
+✓ Pan India Shipping
+
+5. New Arrivals
+
+Display latest jewellery products in modern cards.
+
+6. Customer Reviews
+
+Heading:
+"आमच्या ग्राहकांचे अनुभव"
+
+Display reviews with ratings.
+
+7. Instagram Section
+
+Heading:
+"Instagram वर आम्हाला Follow करा"
+
+Instagram Handle:
+@mrugaya_jewellery_shop
+
+8. Contact Section
+
+WhatsApp Order Button
+
+Contact Text:
+"ऑर्डरसाठी आम्हाला WhatsApp किंवा Instagram वर संपर्क करा."
+
+Footer:
+
+Mrugaya Jewellery
+Premium Artificial Jewellery Collection
+
+Quick Links:
+Home
+Shop
+Collections
+About Us
+Contact
+
+Social Links:
+Instagram
+WhatsApp
+Facebook
+
+SEO Meta Title:
+Mrugaya Jewellery | Premium Artificial Jewellery Online
+
+SEO Description:
+Shop premium artificial jewellery online at Mrugaya Jewellery. Latest designs, affordable prices, secure ordering, and Pan India delivery.
